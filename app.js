@@ -2,7 +2,7 @@
   "use strict";
 
   var WAITLIST_EMBED_URL =
-    "https://docs.google.com/forms/d/e/1FAIpQLScT-6t2Ger-JscriRyEFuoa7rqY7QYBiCTlBbQlUY9frwxOrg/viewform?embedded=true";
+    "https://docs.google.com/forms/d/e/1FAIpQLSdswOdLEbCg8eRb5fjTdy6BD0N8gvjscuO2AmlPdxW08Edj2Q/viewform?embedded=true";
 
   var FEATURES = [
     {
