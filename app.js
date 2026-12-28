@@ -12,34 +12,46 @@
       capKey: "tab0_caption",
     },
     {
-      img: "assets/screenshots/02_transfer_admin_promo.png",
-      altId: "Catat Transaksi dan Transfer DompetKu",
-      altEn: "DompetKu Transaction & Transfer Entry",
+      img: "assets/screenshots/02_transaksi_catat_cepat_promo.png",
+      altId: "Daftar Transaksi dan Net Harian DompetKu",
+      altEn: "DompetKu Transactions and Daily Net",
       capKey: "tab1_caption",
     },
     {
-      img: "assets/screenshots/03_tabungan_aset_promo.png",
-      altId: "Portofolio Tabungan dan Aset DompetKu",
-      altEn: "DompetKu Savings & Assets Portfolio",
+      img: "assets/screenshots/03_wawasan_kesehatan_promo.png",
+      altId: "Skor Kesehatan Keuangan dan Tren 6 Siklus DompetKu",
+      altEn: "DompetKu Financial Health Score and 6-Cycle Trend",
       capKey: "tab2_caption",
     },
     {
-      img: "assets/screenshots/04_anggaran_promo.png",
+      img: "assets/screenshots/04_anggaran_tagihan_promo.png",
       altId: "Anggaran dan Langganan DompetKu",
-      altEn: "DompetKu Budgets & Subscriptions",
+      altEn: "DompetKu Budgets and Subscriptions",
       capKey: "tab3_caption",
     },
     {
-      img: "assets/screenshots/05_kalender_promo.png",
-      altId: "Kalender Transaksi dan Hutang DompetKu",
-      altEn: "DompetKu Transaction Calendar & Debts",
+      img: "assets/screenshots/05_tabungan_aset_promo.png",
+      altId: "Portofolio Tabungan dan Aset DompetKu",
+      altEn: "DompetKu Savings and Assets Portfolio",
       capKey: "tab4_caption",
     },
     {
       img: "assets/screenshots/06_asisten_ai_promo.png",
       altId: "Scan Struk Offline dan Asisten AI DompetKu",
-      altEn: "DompetKu Offline Receipt OCR & AI Assistant",
+      altEn: "DompetKu Offline Receipt OCR and AI Assistant",
       capKey: "tab5_caption",
+    },
+    {
+      img: "assets/screenshots/07_widget_pengingat_promo.png",
+      altId: "Widget Layar Utama dan Pengingat Lokal DompetKu",
+      altEn: "DompetKu Home Screen Widgets and Local Reminders",
+      capKey: "tab6_caption",
+    },
+    {
+      img: "assets/screenshots/08_cadangan_privasi_promo.png",
+      altId: "Cadangan Google Drive Pribadi dan Export Laporan DompetKu",
+      altEn: "DompetKu Personal Google Drive Backup and Exports",
+      capKey: "tab7_caption",
     },
   ];
 
@@ -52,7 +64,7 @@
       nav_privacy: "Privasi",
       nav_faq: "FAQ",
       header_cta: "Daftar Waitlist",
-      hero_eyebrow: "Android • Early Access (v0.12.1)",
+      hero_eyebrow: "Android • Early Access (v0.12.2)",
       hero_title: "Catatan keuangan pribadi yang cepat, lengkap, dan benar-benar milik Anda.",
       hero_lead:
         "100% gratis, tanpa iklan yang mengganggu saat mencatat, tanpa paywall riwayat atau backup, dan tanpa server pengembang. Dilengkapi Bagikan Struk dari WhatsApp, Widget Layar Utama, dan Cadangan Google Drive pribadi.",
@@ -65,8 +77,8 @@
       spec_no_tracker: "0 Pelacak & Heatmap",
       spec_size: "~22 MB Ringan",
       chip_home: "Beranda",
-      chip_transfer: "Transfer",
-      chip_assets: "Aset",
+      chip_transactions: "Transaksi",
+      chip_insights: "Wawasan",
       chip_ocr: "OCR & AI",
       why_label: "Kenapa DompetKu?",
       why_title: "Dibangun untuk mengatasi keluhan terbesar aplikasi keuangan",
@@ -90,32 +102,42 @@
         "Pantau Kekayaan Bersih, catat 1 baris atau suara Bahasa Indonesia (0 izin mikrofon), plus tombol sembunyikan saldo.",
       tab0_caption:
         "Tampilan Beranda dengan Kekayaan Bersih, arus kas siklus, dan pencatatan cepat.",
-      tab1_title: "Kalkulator & Biaya Admin Fleksibel",
+      tab1_title: "Transaksi, Net Harian & Share QRIS",
       tab1_desc:
-        "Format ribuan otomatis (1.000.000), hitung langsung saat input, dan pilih biaya admin transfer di dompet asal atau tujuan.",
+        "Selisih harian (pemasukan dikurangi pengeluaran) di header tanggal, transfer biaya admin fleksibel, dan terima share bukti QRIS dari WhatsApp.",
       tab1_caption:
-        "Catat transaksi atau transfer dengan biaya admin fleksibel di dompet asal atau tujuan.",
-      tab2_title: "Portofolio 10 Tipe Tabungan & Aset",
+        "Daftar transaksi harian lengkap dengan net harian, kalender, dan filter kategori.",
+      tab2_title: "Wawasan & Skor Kesehatan Keuangan",
       tab2_desc:
-        "Kelola Tabungan, Deposito/SBN, Reksadana, Emas (gram), Valas, hingga Saham/ETF lengkap dengan grafik Nilai vs Modal.",
+        "Skor kesehatan otomatis, tren 6 siklus terakhir, dan ringkasan kebiasaan belanja langsung dari data lokal Anda.",
       tab2_caption:
-        "Pantau alokasi aset, untung/rugi belum terealisasi, serta tren Nilai vs Modal.",
+        "Skor Kesehatan Keuangan, grafik tren 6 siklus, dan insight personal lokal.",
       tab3_title: "Anggaran, Rollover & Langganan",
       tab3_desc:
-        "Batas belanja per kategori, rollover sisa, peringatan 80%/100%, serta pelacak tagihan rutin seperti Netflix atau listrik.",
+        "Batas belanja per kategori, rollover sisa, peringatan 80% dan 100%, serta pelacak tagihan rutin dan cicilan.",
       tab3_caption:
         "Kendalikan anggaran bulanan dengan rollover otomatis dan daftar tagihan rutin.",
-      tab4_title: "Kalender, Net Harian & Hutang",
+      tab4_title: "Portofolio 10 Tipe Tabungan & Aset",
       tab4_desc:
-        "Selisih harian (pemasukan − pengeluaran) langsung di header tanggal & kalender, ditambah cicilan hutang/piutang.",
+        "Kelola Tabungan, Deposito/SBN, Reksadana, Emas (gram), Valas, hingga Saham/ETF lengkap dengan grafik alokasi dan Nilai vs Modal.",
       tab4_caption:
-        "Tampilan kalender arus kas harian lengkap dengan ringkasan transaksi dan cicilan.",
-      tab5_title: "Scan Struk Offline, AI & Bot Telegram",
+        "Pantau alokasi aset, untung/rugi belum terealisasi, serta tren Nilai vs Modal.",
+      tab5_title: "Scan Struk Offline & 4 AI BYOK",
       tab5_desc:
-        "Baca struk belanja & QRIS offline dengan mode Hemat Kuota, pilih 4 provider AI pribadi (opsional), atau catat lewat Telegram.",
+        "Baca struk belanja dan QRIS secara offline dengan mode Hemat Token, plus opsi Gemini, OpenAI, Claude, atau DeepSeek memakai kunci pribadi.",
       tab5_caption:
         "Pindai struk offline atau hubungkan kunci AI pribadi (Gemini, OpenAI, Claude, DeepSeek).",
-      latest_tag: "Baru di v0.12.1",
+      tab6_title: "Widget Layar Utama & Pengingat Lokal",
+      tab6_desc:
+        "Widget Catat Cepat (4×1) dan Ringkasan Hari Ini (4×2) dengan sensor privasi otomatis, serta pengingat tagihan H-3, H-1, dan Hari-H.",
+      tab6_caption:
+        "Dua widget layar utama dengan pratinjau langsung dan opsi sensor angka saat terkunci.",
+      tab7_title: "Cadangan Drive Pribadi & Export Lengkap",
+      tab7_desc:
+        "Cadangan lokal dan Google Drive pribadi (terenkripsi opsional), export Excel, CSV, PDF bulanan, serta integrasi Bot Telegram opsional.",
+      tab7_caption:
+        "Simpan cadangan di Google Drive pribadi, lokal, atau export ke Excel, CSV, dan PDF.",
+      latest_tag: "Baru di v0.12.2",
       latest_title: "Makin praktis untuk penggunaan sehari-hari",
       new1_title: "Bagikan dari WhatsApp",
       new1_desc:
@@ -195,7 +217,7 @@
       nav_privacy: "Privacy",
       nav_faq: "FAQ",
       header_cta: "Join Waitlist",
-      hero_eyebrow: "Android • Early Access (v0.12.1)",
+      hero_eyebrow: "Android • Early Access (v0.12.2)",
       hero_title: "Personal finance that is fast, complete, and truly yours.",
       hero_lead:
         "100% free with zero ads interrupting your entry, zero paywalls on history or backups, and zero developer servers. Includes WhatsApp Receipt Sharing, Home Screen Widgets, and personal Google Drive backups.",
@@ -208,8 +230,8 @@
       spec_no_tracker: "0 Trackers & Heatmaps",
       spec_size: "~22 MB Lightweight",
       chip_home: "Home",
-      chip_transfer: "Transfer",
-      chip_assets: "Assets",
+      chip_transactions: "Transactions",
+      chip_insights: "Insights",
       chip_ocr: "OCR & AI",
       why_label: "Why DompetKu?",
       why_title: "Built to fix what frustrates users most in finance apps",
@@ -233,32 +255,42 @@
         "Track Net Worth, log in one line or via voice (zero microphone permission), and mask amounts in public with one tap.",
       tab0_caption:
         "Home dashboard featuring Net Worth, cycle cashflow, and one-line quick entry.",
-      tab1_title: "Calculator & Flexible Admin Fees",
+      tab1_title: "Transactions, Daily Net & QRIS Share",
       tab1_desc:
-        "Built-in calculator, smart thousand separators, and choose whether transfer admin fees deduct from Source or Destination wallet.",
+        "See daily net cashflow on every date header, choose transfer fee bearer (source or destination), and share QRIS proofs straight from WhatsApp.",
       tab1_caption:
-        "Fast transaction and transfer logging with Source or Destination fee bearer control.",
-      tab2_title: "10-Type Savings & Asset Portfolio",
+        "Daily transaction list with net headers, calendar toggle, and category filters.",
+      tab2_title: "Financial Insights & Health Score",
       tab2_desc:
-        "Track Cash Savings, Deposits/Bonds, Mutual Funds, Gold (grams), Forex, and Stocks/ETFs with Value vs. Cost trend charts.",
+        "Automated health score, 6-cycle income vs. expense trend, and personal spending summaries computed locally on your phone.",
       tab2_caption:
-        "Portfolio allocation charts, unrealized P/L, and Value vs. Cost history.",
+        "Financial Health Score, 6-cycle trend chart, and local spending insights.",
       tab3_title: "Budgets, Rollover & Subscriptions",
       tab3_desc:
-        "Set category budgets with rollover, automatic 80%/100% warnings, and track recurring bills and subscriptions.",
+        "Set category budgets with rollover, automatic 80% and 100% warnings, and track recurring bills and installments.",
       tab3_caption:
         "Monthly budget tracking with rollover plus recurring bill and subscription schedules.",
-      tab4_title: "Calendar, Daily Net & Debts",
+      tab4_title: "10-Type Savings & Asset Portfolio",
       tab4_desc:
-        "See daily net cashflow (income − expense) directly on date headers and calendar view, plus partial debt installments.",
+        "Track Cash Savings, Deposits/Bonds, Mutual Funds, Gold (grams), Forex, and Stocks/ETFs with allocation and Value vs. Cost charts.",
       tab4_caption:
-        "Calendar cashflow overview with daily net summaries and debt installment tracking.",
-      tab5_title: "Offline Receipt OCR, AI & Telegram Bot",
+        "Portfolio allocation charts, unrealized P/L, and Value vs. Cost history.",
+      tab5_title: "Offline Receipt OCR & 4 AI BYOK",
       tab5_desc:
-        "Scan receipts and QRIS screenshots offline, optionally bring your own AI key (4 providers), or log via your own Telegram bot.",
+        "Scan receipts and QRIS screenshots offline with Token Saver mode, plus optional Gemini, OpenAI, Claude, or DeepSeek using your own key.",
       tab5_caption:
         "Hybrid offline OCR with optional BYOK AI (Gemini, OpenAI, Claude, DeepSeek).",
-      latest_tag: "New in v0.12.1",
+      tab6_title: "Home Widgets & Local Reminders",
+      tab6_desc:
+        "Quick Add (4×1) and Today Summary (4×2) widgets with privacy masking, plus local D-3, D-1, and D-day bill reminders.",
+      tab6_caption:
+        "Two home screen widgets with live preview and optional privacy masking when locked.",
+      tab7_title: "Personal Drive Backup & Full Exports",
+      tab7_desc:
+        "Local backup and optional encrypted personal Google Drive folder, Excel, CSV, monthly PDF reports, plus optional Telegram bot sync.",
+      tab7_caption:
+        "Back up to your own Google Drive, local storage, or export Excel, CSV, and PDF.",
+      latest_tag: "New in v0.12.2",
       latest_title: "Even faster for everyday money habits",
       new1_title: "Share from WhatsApp",
       new1_desc:

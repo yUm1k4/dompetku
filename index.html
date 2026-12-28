@@ -66,7 +66,7 @@
     <section id="top" class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="hero-eyebrow" data-i18n="hero_eyebrow">Android • Early Access (v0.12.1)</span>
+          <span class="hero-eyebrow" data-i18n="hero_eyebrow">Android • Early Access (v0.12.2)</span>
           <h1 data-i18n="hero_title">Catatan keuangan pribadi yang cepat, lengkap, dan benar-benar milik Anda.</h1>
           <p class="hero-lead" data-i18n="hero_lead">
             100% gratis, tanpa iklan yang mengganggu saat mencatat, tanpa paywall riwayat atau backup, dan tanpa server pengembang. Dilengkapi Bagikan Struk dari WhatsApp, Widget Layar Utama, dan Cadangan Google Drive pribadi.
@@ -114,12 +114,12 @@
 
         <div class="hero-visual">
           <div class="phone-stage">
-            <img id="hero-preview-img" src="assets/screenshots/01_beranda_promo.png" alt="Tampilan Beranda DompetKu" width="540" height="960">
+            <img id="hero-preview-img" src="assets/screenshots/01_beranda_promo.png" alt="Tampilan Beranda DompetKu" width="540" height="960" fetchpriority="high">
           </div>
           <div class="hero-preview-nav" role="tablist" aria-label="Pratinjau cepat">
             <button type="button" class="preview-chip active" data-hero-img="assets/screenshots/01_beranda_promo.png" data-i18n="chip_home">Beranda</button>
-            <button type="button" class="preview-chip" data-hero-img="assets/screenshots/02_transfer_admin_promo.png" data-i18n="chip_transfer">Transfer</button>
-            <button type="button" class="preview-chip" data-hero-img="assets/screenshots/03_tabungan_aset_promo.png" data-i18n="chip_assets">Aset</button>
+            <button type="button" class="preview-chip" data-hero-img="assets/screenshots/02_transaksi_catat_cepat_promo.png" data-i18n="chip_transactions">Transaksi</button>
+            <button type="button" class="preview-chip" data-hero-img="assets/screenshots/03_wawasan_kesehatan_promo.png" data-i18n="chip_insights">Wawasan</button>
             <button type="button" class="preview-chip" data-hero-img="assets/screenshots/06_asisten_ai_promo.png" data-i18n="chip_ocr">OCR & AI</button>
           </div>
         </div>
@@ -188,24 +188,32 @@
               <span class="feature-tab-desc" data-i18n="tab0_desc">Pantau Kekayaan Bersih, catat 1 baris atau suara Bahasa Indonesia (0 izin mikrofon), plus tombol sembunyikan saldo.</span>
             </button>
             <button type="button" class="feature-tab" role="tab" aria-selected="false" data-index="1">
-              <span class="feature-tab-title" data-i18n="tab1_title">Kalkulator & Biaya Admin Fleksibel</span>
-              <span class="feature-tab-desc" data-i18n="tab1_desc">Format ribuan otomatis (1.000.000), hitung langsung saat input, dan pilih biaya admin transfer di dompet asal atau tujuan.</span>
+              <span class="feature-tab-title" data-i18n="tab1_title">Transaksi, Net Harian & Share QRIS</span>
+              <span class="feature-tab-desc" data-i18n="tab1_desc">Selisih harian (pemasukan dikurangi pengeluaran) di header tanggal, transfer biaya admin fleksibel, dan terima share bukti QRIS dari WhatsApp.</span>
             </button>
             <button type="button" class="feature-tab" role="tab" aria-selected="false" data-index="2">
-              <span class="feature-tab-title" data-i18n="tab2_title">Portofolio 10 Tipe Tabungan & Aset</span>
-              <span class="feature-tab-desc" data-i18n="tab2_desc">Kelola Tabungan, Deposito/SBN, Reksadana, Emas (gram), Valas, hingga Saham/ETF lengkap dengan grafik Nilai vs Modal.</span>
+              <span class="feature-tab-title" data-i18n="tab2_title">Wawasan & Skor Kesehatan Keuangan</span>
+              <span class="feature-tab-desc" data-i18n="tab2_desc">Skor kesehatan otomatis, tren 6 siklus terakhir, dan ringkasan kebiasaan belanja langsung dari data lokal Anda.</span>
             </button>
             <button type="button" class="feature-tab" role="tab" aria-selected="false" data-index="3">
               <span class="feature-tab-title" data-i18n="tab3_title">Anggaran, Rollover & Langganan</span>
-              <span class="feature-tab-desc" data-i18n="tab3_desc">Batas belanja per kategori, rollover sisa, peringatan 80%/100%, serta pelacak tagihan rutin seperti Netflix atau listrik.</span>
+              <span class="feature-tab-desc" data-i18n="tab3_desc">Batas belanja per kategori, rollover sisa, peringatan 80% dan 100%, serta pelacak tagihan rutin dan cicilan.</span>
             </button>
             <button type="button" class="feature-tab" role="tab" aria-selected="false" data-index="4">
-              <span class="feature-tab-title" data-i18n="tab4_title">Kalender, Net Harian & Hutang</span>
-              <span class="feature-tab-desc" data-i18n="tab4_desc">Selisih harian (pemasukan − pengeluaran) langsung di header tanggal & kalender, ditambah cicilan hutang/piutang.</span>
+              <span class="feature-tab-title" data-i18n="tab4_title">Portofolio 10 Tipe Tabungan & Aset</span>
+              <span class="feature-tab-desc" data-i18n="tab4_desc">Kelola Tabungan, Deposito/SBN, Reksadana, Emas (gram), Valas, hingga Saham/ETF lengkap dengan grafik alokasi dan Nilai vs Modal.</span>
             </button>
             <button type="button" class="feature-tab" role="tab" aria-selected="false" data-index="5">
-              <span class="feature-tab-title" data-i18n="tab5_title">Scan Struk Offline, AI & Bot Telegram</span>
-              <span class="feature-tab-desc" data-i18n="tab5_desc">Baca struk belanja & QRIS offline dengan mode Hemat Kuota, pilih 4 provider AI pribadi (opsional), atau catat lewat Telegram.</span>
+              <span class="feature-tab-title" data-i18n="tab5_title">Scan Struk Offline & 4 AI BYOK</span>
+              <span class="feature-tab-desc" data-i18n="tab5_desc">Baca struk belanja dan QRIS secara offline dengan mode Hemat Token, plus opsi Gemini, OpenAI, Claude, atau DeepSeek memakai kunci pribadi.</span>
+            </button>
+            <button type="button" class="feature-tab" role="tab" aria-selected="false" data-index="6">
+              <span class="feature-tab-title" data-i18n="tab6_title">Widget Layar Utama & Pengingat Lokal</span>
+              <span class="feature-tab-desc" data-i18n="tab6_desc">Widget Catat Cepat (4×1) dan Ringkasan Hari Ini (4×2) dengan sensor privasi otomatis, serta pengingat tagihan H-3, H-1, dan Hari-H.</span>
+            </button>
+            <button type="button" class="feature-tab" role="tab" aria-selected="false" data-index="7">
+              <span class="feature-tab-title" data-i18n="tab7_title">Cadangan Drive Pribadi & Export Lengkap</span>
+              <span class="feature-tab-desc" data-i18n="tab7_desc">Cadangan lokal dan Google Drive pribadi (terenkripsi opsional), export Excel, CSV, PDF bulanan, serta integrasi Bot Telegram opsional.</span>
             </button>
           </div>
 
@@ -219,7 +227,7 @@
 
         <div class="latest-strip">
           <div class="latest-strip-head">
-            <span class="latest-tag" data-i18n="latest_tag">Baru di v0.12.1</span>
+            <span class="latest-tag" data-i18n="latest_tag">Baru di v0.12.2</span>
             <h3 data-i18n="latest_title">Makin praktis untuk penggunaan sehari-hari</h3>
           </div>
           <div class="latest-grid">

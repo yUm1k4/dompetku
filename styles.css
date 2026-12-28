@@ -991,7 +991,11 @@ button {
   .showcase-grid {
     grid-template-columns: 1.05fr 0.95fr;
     gap: 48px;
-    align-items: center;
+    align-items: start;
+  }
+  .showcase-display {
+    position: sticky;
+    top: 96px;
   }
   .latest-grid {
     grid-template-columns: repeat(4, 1fr);
