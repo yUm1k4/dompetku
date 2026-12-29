@@ -1,9 +1,6 @@
 (function () {
   "use strict";
 
-  var WAITLIST_EMBED_URL =
-    "https://docs.google.com/forms/d/e/1FAIpQLSdswOdLEbCg8eRb5fjTdy6BD0N8gvjscuO2AmlPdxW08Edj2Q/viewform?embedded=true";
-
   var FEATURES = [
     {
       img: "assets/screenshots/01_beranda_promo.png",
@@ -57,25 +54,25 @@
 
   var I18N = {
     id: {
-      page_title: "DompetKu — Catatan Keuangan Offline, Tanpa Iklan & Privat",
+      page_title: "DompetKu: Catatan Keuangan Offline, Tanpa Iklan & Privat",
       skip_link: "Loncat ke konten utama",
       nav_features: "Fitur",
-      nav_waitlist: "Early Access",
+      nav_waitlist: "Coba Sekarang",
       nav_privacy: "Privasi",
       nav_faq: "FAQ",
-      header_cta: "Daftar Waitlist",
-      hero_eyebrow: "Android • Early Access (v0.12.2)",
+      header_cta: "Coba Sekarang",
+      hero_eyebrow: "Android • Closed Testing Live",
       hero_title: "Catatan keuangan pribadi yang cepat, lengkap, dan benar-benar milik Anda.",
       hero_lead:
         "100% gratis, tanpa iklan yang mengganggu saat mencatat, tanpa paywall riwayat atau backup, dan tanpa server pengembang. Dilengkapi Bagikan Struk dari WhatsApp, Widget Layar Utama, dan Cadangan Google Drive pribadi.",
-      hero_cta_primary: "Daftar Early Access (20 Detik)",
+      hero_cta_primary: "Install via Play Store (1 Menit)",
       hero_cta_secondary: "Grup Telegram (Opsional)",
       hero_note:
-        "Tidak wajib gabung grup — cukup isi Gmail Play Store Anda untuk menerima 1× email undangan saat Closed Testing dibuka.",
+        "Gratis, 0 iklan, langsung bisa di-install sekarang lewat 3 langkah singkat (Google Group + Play Store).",
       spec_no_ads: "0 Iklan",
       spec_offline: "100% Offline-First",
       spec_no_tracker: "0 Pelacak & Heatmap",
-      spec_size: "~22 MB Ringan",
+      spec_size: "~11 MB Ringan",
       chip_home: "Beranda",
       chip_transactions: "Transaksi",
       chip_insights: "Wawasan",
@@ -137,7 +134,7 @@
         "Cadangan lokal dan Google Drive pribadi (terenkripsi opsional), export Excel, CSV, PDF bulanan, serta integrasi Bot Telegram opsional.",
       tab7_caption:
         "Simpan cadangan di Google Drive pribadi, lokal, atau export ke Excel, CSV, dan PDF.",
-      latest_tag: "Baru di v0.12.2",
+      latest_tag: "Fitur Unggulan",
       latest_title: "Makin praktis untuk penggunaan sehari-hari",
       new1_title: "Bagikan dari WhatsApp",
       new1_desc:
@@ -151,30 +148,35 @@
       new4_title: "Cadangan Google Drive",
       new4_desc:
         "Opsional simpan otomatis ke ruang pribadi di Drive Anda sendiri, lengkap dengan kunci kata sandi.",
-      wl_label: "Early Access & Closed Testing",
-      wl_title: "Ikut coba lebih awal sesuai kenyamanan Anda",
+      wl_label: "Closed Testing • Aktif Sekarang",
+      wl_title: "Install DompetKu di Google Play dalam 1 menit",
       wl_subtitle:
-        "Saat ini kami menunggu verifikasi akun Google Play Console sebelum membuka Closed Testing (14 hari). Anda bebas memilih jalur yang paling nyaman.",
-      t1_kicker: "Jalur Utama • Tanpa Wajib Gabung Grup",
-      t1_title: "Daftar lewat Email (20 Detik)",
+        "Akses Closed Testing Google Play sudah resmi live. Tidak perlu menunggu ditambah manual lagi: cukup ikuti 3 klik berikut memakai akun Gmail yang sama.",
+      t1_kicker: "Jalur Instan • Tanpa Menunggu",
+      t1_title: "3 Langkah Install di Google Play",
       t1_desc:
-        "Cocok bagi Anda yang tidak ingin ramai notifikasi grup. Cukup tinggalkan alamat Gmail Play Store Anda.",
-      t1_li1: "Menerima 1× email undangan begitu akses Closed Testing dibuka.",
-      t1_li2: "Email hanya dipakai untuk daftar akses Google Play — bebas spam.",
-      t1_li3: "Bisa pilih ikut jadi tester 14 hari atau tunggu rilis publik v1.0.",
-      t1_btn: "Isi Form Gmail Waitlist",
-      t1_embed_btn: "Tampilkan Form di Sini",
-      t1_embed_hide: "Sembunyikan Form",
-      t2_kicker: "Opsional • Komunitas Kecil",
-      t2_title: "Grup Telegram Tester (Private)",
+        "Akses langsung terbuka otomatis begitu bergabung ke Google Group (setelan tanpa spam email).",
+      st1_title: "Gabung Google Group Tester",
+      st1_desc: "Membuka izin akses Play Store secara otomatis. Tanpa spam email.",
+      st2_title: "Aktifkan Akses Tester (Web)",
+      st2_desc: 'Tekan "Menjadi penguji / Become a tester" dengan akun Gmail yang sama.',
+      st3_title: "Install di Google Play Store (~11 MB)",
+      st3_desc:
+        "Mohon tetap terpasang 14 hari (bisa pakai Mode Demo di Lainnya > Data & Cadangan).",
+      st1_btn: "1. Gabung Google Group",
+      st2_btn: "2. Aktifkan Tester (Web)",
+      st3_btn: "3. Buka Google Play Store",
+      t2_kicker: "Opsional • Komunitas & Masukan",
+      t2_title: "Grup Telegram & Form Masukan",
       t2_desc:
-        "Khusus bagi yang senang melihat perkembangan fitur baru, berdiskusi singkat, atau membantu memberi masukan cepat.",
-      t2_li1: "Grup privat — nomor HP Anda tetap tersembunyi & bebas spam bot.",
-      t2_li2: "Info rilis terbaru & ruang usul fitur langsung ke developer.",
-      t2_li3: "100% opsional — pastikan tetap mengisi Form Gmail di sebelah.",
+        "Khusus bagi yang ingin mengikuti update fitur terbaru, diskusi singkat, atau mengirim laporan bug langsung ke developer.",
+      t2_li1: "Grup Telegram privat, nomor HP tetap tersembunyi dan bebas spam bot.",
+      t2_li2: "Info update versi & ruang usul fitur selama masa uji coba 14 hari.",
+      t2_li3: "100% opsional, tetap bisa langsung install lewat 3 langkah di sebelah.",
       t2_btn: "Gabung Grup Telegram",
+      t2_feedback_btn: "Kirim Feedback / Lapor Bug",
       wl_hint:
-        'Sudah mencoba versi Beta dan menemukan kendala atau saran? Kirim lewat <a href="https://forms.gle/Y7aFtmwzi9RnNBEr9" target="_blank" rel="noopener noreferrer" style="color: var(--emerald-700); font-weight: 600; text-decoration: underline;">Form Feedback Tester</a>.',
+        'Kesulitan gabung Google Group? Tetap bisa daftar manual lewat <a href="https://forms.gle/5TQbeHHY7vtNamQo6" target="_blank" rel="noopener noreferrer" style="color: var(--emerald-700); font-weight: 600; text-decoration: underline;">Form Gmail Waitlist</a>.',
       priv_label: "Janji Privasi",
       priv_title: "Catatan uang Anda bukan barang dagangan kami",
       priv_desc:
@@ -193,42 +195,43 @@
       a1: "Ya. Seluruh fitur keuangan, riwayat transaksi tanpa batas, export Excel/CSV/PDF, widget, dan backup selalu gratis tanpa iklan. Dukungan biaya pengembangan murni bersifat sukarela (seperti traktir kopi).",
       q2: "Apakah data transaksi saya disimpan di server developer?",
       a2: "Tidak. Kami tidak mengoperasikan server penyimpan data pengguna. Jika Anda mengaktifkan Cadangan Google Drive, file tersimpan langsung di ruang tersembunyi khusus aplikasi pada akun Google Drive pribadi Anda sendiri.",
-      q3: "Kenapa perlu mengisi alamat Gmail Play Store di Form Waitlist?",
-      a3: "Google Play mewajibkan akun developer baru menjalankan Closed Testing (minimal 12 akun Gmail yang terdaftar selama 14 hari berturut-turut) sebelum aplikasi bisa tampil publik. Email Anda hanya dipakai untuk membuka akses uji coba resmi tersebut dan mengirim 1× undangan rilis.",
-      q4: "Apakah saya wajib bergabung ke Grup Telegram?",
-      a4: "Tidak wajib sama sekali. Anda cukup mengisi Form Gmail Waitlist saja; kami akan mengirim undangan lewat email saat akses Play Store dibuka. Grup Telegram bersifat 100% opsional bagi yang ingin diskusi fitur lebih cepat.",
+      q3: "Kenapa harus gabung Google Group dulu sebelum buka Play Store?",
+      a3: "Google Play mewajibkan akun developer baru menjalankan Closed Testing (minimal 12 akun Gmail aktif selama 14 hari berturut-turut) sebelum aplikasi tampil publik. Gabung Google Group membuka akses install otomatis tanpa menunggu input manual dan tanpa spam email (langganan grup diatur nonaktif).",
+      q4: "Apakah saya wajib gabung Grup Telegram atau memasukkan data asli?",
+      a4: "Keduanya tidak wajib. Grup Telegram bersifat 100% opsional untuk diskusi cepat. Di dalam aplikasi tersedia Mode Demo (Lainnya > Data & Cadangan > Muat Data Contoh) supaya Anda bisa mencoba seluruh fitur tanpa memasukkan angka pribadi.",
       q5: "Kalau ganti HP, apakah data bisa dipindahkan dengan aman?",
       a5: "Bisa. Anda dapat memindahkan seluruh data gratis lewat file cadangan lokal maupun Cadangan Google Drive pribadi (lengkap dengan pratinjau isi sebelum memulihkan dan opsi kunci kata sandi).",
       sup_title: "Suka dengan misi aplikasi tanpa iklan?",
       sup_desc:
-        "DompetKu dikembangkan secara independen oleh Yumika Software. Seluruh fitur keuangan akan tetap gratis selamanya — jika merasa terbantu, Anda dapat mendukung pengembangan secara sukarela lewat SociaBuzz TRIBE.",
+        "DompetKu dikembangkan secara independen oleh Yumika Software. Seluruh fitur keuangan akan tetap gratis selamanya. Jika merasa terbantu, Anda dapat mendukung pengembangan secara sukarela lewat SociaBuzz TRIBE.",
       sup_btn: "Dukung via SociaBuzz",
-      ft_waitlist: "Form Waitlist",
+      ft_group: "Google Group Tester",
+      ft_optin: "Opt-in Play Store",
       ft_feedback: "Form Feedback",
       ft_privacy: "Kebijakan Privasi",
       ft_rights: "Dibuat dengan fokus privasi & kecepatan.",
       ft_note: "Offline-first • 0 Iklan • Tanpa server pengembang",
     },
     en: {
-      page_title: "DompetKu — Offline-First, Ad-Free & Private Expense Tracker",
+      page_title: "DompetKu: Offline-First, Ad-Free & Private Expense Tracker",
       skip_link: "Skip to main content",
       nav_features: "Features",
-      nav_waitlist: "Early Access",
+      nav_waitlist: "Try Now",
       nav_privacy: "Privacy",
       nav_faq: "FAQ",
-      header_cta: "Join Waitlist",
-      hero_eyebrow: "Android • Early Access (v0.12.2)",
+      header_cta: "Try Now",
+      hero_eyebrow: "Android • Closed Testing Live",
       hero_title: "Personal finance that is fast, complete, and truly yours.",
       hero_lead:
         "100% free with zero ads interrupting your entry, zero paywalls on history or backups, and zero developer servers. Includes WhatsApp Receipt Sharing, Home Screen Widgets, and personal Google Drive backups.",
-      hero_cta_primary: "Join Early Access (20 sec)",
+      hero_cta_primary: "Install on Play Store (1 min)",
       hero_cta_secondary: "Telegram Group (Optional)",
       hero_note:
-        "No group required — simply leave your Play Store Gmail to receive one invite email when Closed Testing opens.",
+        "Free, zero ads, ready to install right now in 3 quick steps (Google Group + Play Store).",
       spec_no_ads: "0 Ads",
       spec_offline: "100% Offline-First",
       spec_no_tracker: "0 Trackers & Heatmaps",
-      spec_size: "~22 MB Lightweight",
+      spec_size: "~11 MB Lightweight",
       chip_home: "Home",
       chip_transactions: "Transactions",
       chip_insights: "Insights",
@@ -290,7 +293,7 @@
         "Local backup and optional encrypted personal Google Drive folder, Excel, CSV, monthly PDF reports, plus optional Telegram bot sync.",
       tab7_caption:
         "Back up to your own Google Drive, local storage, or export Excel, CSV, and PDF.",
-      latest_tag: "New in v0.12.2",
+      latest_tag: "Highlights",
       latest_title: "Even faster for everyday money habits",
       new1_title: "Share from WhatsApp",
       new1_desc:
@@ -300,34 +303,39 @@
         "Quick Add (4×1) and Today Summary (4×2) widgets with automatic privacy masking.",
       new3_title: "Local Reminder Center",
       new3_desc:
-        "Flexible logging days, D-3/D-1/D-day bill alerts, and budget warnings — 100% locally without Telegram.",
+        "Flexible logging days, D-3/D-1/D-day bill alerts, and budget warnings, 100% locally without Telegram.",
       new4_title: "Google Drive Backup",
       new4_desc:
         "Optional auto-backups inside your own hidden Drive app folder, with optional password encryption.",
-      wl_label: "Early Access & Closed Testing",
-      wl_title: "Join early on your own terms",
+      wl_label: "Closed Testing • Live Now",
+      wl_title: "Install DompetKu on Google Play in 1 minute",
       wl_subtitle:
-        "We are waiting for Google Play Console verification before starting Closed Testing (14 days). Pick the option that suits you best.",
-      t1_kicker: "Primary • No Group Required",
-      t1_title: "Join via Email (20 Seconds)",
+        "Google Play Closed Testing is officially live. No manual waiting required: follow these 3 clicks using the same Gmail account.",
+      t1_kicker: "Instant Access • No Waiting",
+      t1_title: "3 Steps to Install on Google Play",
       t1_desc:
-        "Ideal if you prefer quiet notifications. Simply leave the Gmail address linked to your Google Play Store.",
-      t1_li1: "Receive a single invite email as soon as Closed Testing opens.",
-      t1_li2: "Used solely for Google Play test access — zero spam.",
-      t1_li3: "Choose to help test for 14 days or get notified for v1.0 launch.",
-      t1_btn: "Open Gmail Waitlist Form",
-      t1_embed_btn: "Show Form Inline",
-      t1_embed_hide: "Hide Form",
-      t2_kicker: "Optional • Small Community",
-      t2_title: "Telegram Tester Group (Private)",
+        "Access unlocks automatically as soon as you join the Google Group (email notifications disabled).",
+      st1_title: "Join the Tester Google Group",
+      st1_desc: "Unlocks Play Store test access automatically. Zero email spam.",
+      st2_title: "Opt In as a Tester (Web)",
+      st2_desc: 'Tap "Become a tester" using the exact same Gmail account.',
+      st3_title: "Install from Google Play (~11 MB)",
+      st3_desc:
+        "Please keep it installed for 14 days (try Demo Mode under More > Data & Backup).",
+      st1_btn: "1. Join Google Group",
+      st2_btn: "2. Become a Tester (Web)",
+      st3_btn: "3. Open Google Play Store",
+      t2_kicker: "Optional • Community & Feedback",
+      t2_title: "Telegram Group & Feedback Form",
       t2_desc:
-        "Optional space for those who enjoy sneak peeks, short chats, and suggesting features directly.",
-      t2_li1: "Private group — your phone number stays hidden & bot-spam free.",
-      t2_li2: "Early update notes and direct feedback loop with the developer.",
-      t2_li3: "100% optional — remember to submit the Gmail form too.",
+        "Optional space for release updates, quick chats, or reporting bugs straight to the developer.",
+      t2_li1: "Private Telegram group with hidden phone numbers and zero bot spam.",
+      t2_li2: "Release notes and feature requests during the 14-day test window.",
+      t2_li3: "100% optional, you can install directly using the 3 steps beside.",
       t2_btn: "Join Telegram Group",
+      t2_feedback_btn: "Send Feedback / Report Bug",
       wl_hint:
-        'Already trying the Beta and spotted a bug or idea? Share it via our <a href="https://forms.gle/Y7aFtmwzi9RnNBEr9" target="_blank" rel="noopener noreferrer" style="color: var(--emerald-700); font-weight: 600; text-decoration: underline;">Tester Feedback Form</a>.',
+        'Having trouble joining the Google Group? You can still submit manually via the <a href="https://forms.gle/5TQbeHHY7vtNamQo6" target="_blank" rel="noopener noreferrer" style="color: var(--emerald-700); font-weight: 600; text-decoration: underline;">Gmail Waitlist Form</a>.',
       priv_label: "Privacy Promise",
       priv_title: "Your financial records are never our product",
       priv_desc:
@@ -346,17 +354,18 @@
       a1: "Yes. Every finance feature, unlimited history, Excel/CSV/PDF exports, widgets, and backups stay free forever without ads. Supporting development is strictly voluntary (like buying a coffee).",
       q2: "Do you store my transactions on a developer server?",
       a2: "No. We do not operate a backend database. When you enable Google Drive Backup, files are written straight to the hidden app folder inside your own Google Drive account.",
-      q3: "Why do you ask for my Play Store Gmail on the waitlist?",
-      a3: "Google Play requires new personal developer accounts to run a 14-day Closed Test with at least 12 opted-in Gmail accounts before going public. Your email is only used to unlock that official test invite and notify you once.",
-      q4: "Do I have to join the Telegram group?",
-      a4: "Not at all. Submitting the Gmail Waitlist Form is enough — we will email you when the Play Store invite opens. The Telegram group is completely optional.",
+      q3: "Why do I need to join the Google Group before opening Play Store?",
+      a3: "Google Play requires new personal developer accounts to run a 14-day Closed Test with at least 12 opted-in Gmail accounts before going public. Joining the Google Group unlocks instant access without manual approval and with zero spam (group emails are muted).",
+      q4: "Do I have to join Telegram or enter real financial data?",
+      a4: "Neither is required. The Telegram group is completely optional. Inside the app, built-in Demo Mode (More > Data & Backup > Load Demo Data) lets you explore every feature without entering real numbers.",
       q5: "Can I move my data safely when switching phones?",
       a5: "Yes. Transfer everything free using local backup files or optional personal Google Drive backups, complete with a dry-run preview before restoring and optional password encryption.",
       sup_title: "Like the zero-ad mission?",
       sup_desc:
-        "DompetKu is independently built by Yumika Software. All finance features remain free forever — if the app helps you, voluntary support is available via SociaBuzz TRIBE.",
+        "DompetKu is independently built by Yumika Software. All finance features remain free forever. If the app helps you, voluntary support is available via SociaBuzz TRIBE.",
       sup_btn: "Support via SociaBuzz",
-      ft_waitlist: "Waitlist Form",
+      ft_group: "Tester Google Group",
+      ft_optin: "Play Store Opt-in",
       ft_feedback: "Feedback Form",
       ft_privacy: "Privacy Policy",
       ft_rights: "Built for privacy & speed.",
@@ -393,12 +402,6 @@
 
     var toggleLabel = document.getElementById("lang-toggle-label");
     if (toggleLabel) toggleLabel.textContent = currentLang === "id" ? "EN" : "ID";
-
-    var embedBtn = document.getElementById("embed-toggle-btn");
-    var embedBox = document.getElementById("form-embed-container");
-    if (embedBtn && embedBox) {
-      embedBtn.textContent = embedBox.hidden ? dict.t1_embed_btn : dict.t1_embed_hide;
-    }
 
     updateShowcase(activeFeatureIdx);
 
@@ -476,27 +479,6 @@
       });
     }
 
-    // On-demand inline waitlist form embed
-    var embedBtn = document.getElementById("embed-toggle-btn");
-    var embedBox = document.getElementById("form-embed-container");
-    var iframe = document.getElementById("waitlist-iframe");
-    if (embedBtn && embedBox && iframe) {
-      embedBtn.addEventListener("click", function () {
-        var willShow = embedBox.hidden;
-        if (willShow && !iframe.getAttribute("src")) {
-          iframe.setAttribute("src", WAITLIST_EMBED_URL);
-        }
-        embedBox.hidden = !willShow;
-        embedBtn.setAttribute("aria-expanded", willShow ? "true" : "false");
-        embedBtn.textContent = willShow
-          ? I18N[currentLang].t1_embed_hide
-          : I18N[currentLang].t1_embed_btn;
-        if (willShow) {
-          embedBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        }
-      });
-    }
-
     // FAQ accordion
     var faqItems = document.querySelectorAll(".faq-item");
     for (var f = 0; f < faqItems.length; f++) {
@@ -506,7 +488,6 @@
         if (!trigger || !panel) return;
         trigger.addEventListener("click", function () {
           var isOpen = item.classList.contains("open");
-          // Close others for cleaner reading
           for (var k = 0; k < faqItems.length; k++) {
             faqItems[k].classList.remove("open");
             var otherBtn = faqItems[k].querySelector(".faq-trigger");
